@@ -1,0 +1,21 @@
+[package]
+name = "loglens-app"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "LogLens Tauri v2 desktop application"
+
+[lib]
+name = "loglens_app_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+loglens-core = { path = "../crates/loglens-core" }
+loglens-formats = { path = "../crates/loglens-formats" }
+serde.workspace = true
+serde_json.workspace = true
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"

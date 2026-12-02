@@ -1,0 +1,18 @@
+[package]
+name = "loglens-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "CLI for LogLens log analyzer"
+
+[[bin]]
+name = "loglens"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+chrono.workspace = true
+clap.workspace = true
+loglens-core = { path = "../loglens-core" }
+loglens-formats = { path = "../loglens-formats" }
+serde_json.workspace = true

@@ -1,0 +1,17 @@
+[package]
+name = "loglens-formats"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Log format detection, parsers, custom TOML formats, and timestamp parsing for LogLens"
+
+[dependencies]
+chrono.workspace = true
+regex.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+toml.workspace = true
+
+[dev-dependencies]
+proptest.workspace = true

@@ -1,0 +1,24 @@
+[package]
+name = "loglens-benches"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+chrono.workspace = true
+clap.workspace = true
+loglens-core = { path = "../crates/loglens-core" }
+loglens-formats = { path = "../crates/loglens-formats" }
+
+[dev-dependencies]
+criterion = "0.5"
+tempfile.workspace = true
+
+[[bin]]
+name = "gen-big-log"
+path = "src/bin/gen_big_log.rs"
+
+[[bench]]
+name = "engine_bench"
+harness = false

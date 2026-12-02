@@ -1,0 +1,30 @@
+[package]
+name = "loglens-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "High-performance memory-mapped log analysis engine for LogLens"
+
+[dependencies]
+aho-corasick.workspace = true
+anyhow.workspace = true
+chrono.workspace = true
+csv.workspace = true
+flate2.workspace = true
+loglens-formats = { path = "../loglens-formats" }
+memchr.workspace = true
+memmap2.workspace = true
+notify.workspace = true
+rayon.workspace = true
+regex.workspace = true
+rusqlite.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tar.workspace = true
+tempfile.workspace = true
+thiserror.workspace = true
+zip.workspace = true
+zstd.workspace = true
+
+[dev-dependencies]
+proptest.workspace = true

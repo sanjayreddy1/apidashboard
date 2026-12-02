@@ -1,0 +1,8 @@
+# Example Custom TOML Format Definition
+
+[[format]]
+name = "custom_service"
+pattern = '^(?P<ts>\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}) \[(?P<lvl>[A-Z]+)\] (?P<svc>\S+): (?P<msg>.*)$'
+timestamp_field = "ts"
+level_field = "lvl"
+message_field = "msg"
